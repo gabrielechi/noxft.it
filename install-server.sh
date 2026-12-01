@@ -11,7 +11,7 @@ NOX_TMP=""
 trap '[ -n "$NOX_TMP" ] && rm -rf "$NOX_TMP"' EXIT
 
 main() {
-  local url="https://github.com/gabrielechi/Nox/releases/download/v.3.4/NOX-Server-linux-x64.zip"
+  local url="https://github.com/gabrielechi/Nox/releases/download/v.4.0/NOX-Server-linux-x64.zip"
   local dir="${NOX_SERVER_DIR:-$HOME/nox-server}"
 
   fail() { printf '\nNOX: %s\n' "$1" >&2; exit 1; }
