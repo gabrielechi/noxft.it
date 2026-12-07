@@ -7,7 +7,7 @@
 & {
   $ErrorActionPreference = 'Stop'
   $ProgressPreference = 'SilentlyContinue'
-  $url = 'https://github.com/gabrielechi/Nox/releases/download/v.4.0/NOX-Server-win-x64.zip'
+  $url = 'https://github.com/gabrielechi/Nox/releases/download/v.5.0/NOX-Server-win-x64.zip'
   $dir = if ($env:NOX_SERVER_DIR) { $env:NOX_SERVER_DIR } else { Join-Path $env:LOCALAPPDATA 'NOX Server' }
 
   try {
