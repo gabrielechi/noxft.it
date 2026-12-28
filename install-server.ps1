@@ -1,5 +1,5 @@
 # NOX server installer for Windows x64.
-#   powershell -c "irm https://noxft.it/install-server.ps1 | iex"
+#   powershell -c "irm https://gchillon.com/nox/install-server.ps1 | iex"
 # Checks that this is 64-bit Windows on an x64 processor, downloads the official package from the
 # NOX GitHub release and installs it in %LOCALAPPDATA%\NOX Server (or $env:NOX_SERVER_DIR).
 # An existing appsettings.json and the data folder are kept. No administrator rights are needed
@@ -13,7 +13,7 @@
   try {
     # 1. operating system and architecture
     if ($env:OS -ne 'Windows_NT') {
-      throw 'this installer is for Windows. On Linux use: curl -fsSL https://noxft.it/install-server.sh | bash'
+      throw 'this installer is for Windows. On Linux use: curl -fsSL https://gchillon.com/nox/install-server.sh | bash'
     }
     if (-not [Environment]::Is64BitOperatingSystem) {
       throw 'a 64-bit Windows is required; this system is 32-bit.'

@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # NOX server installer for Linux x64.
-#   curl -fsSL https://noxft.it/install-server.sh | bash
+#   curl -fsSL https://gchillon.com/nox/install-server.sh | bash
 # Checks that this is Linux on x64, downloads the official package from the NOX GitHub release,
 # and installs it in ~/nox-server (or $NOX_SERVER_DIR). An existing appsettings.json and the
 # data/ folder are kept. Nothing runs as root and the server is not started automatically.
@@ -19,7 +19,7 @@ main() {
   # 1. operating system and architecture
   local os arch bits
   os="$(uname -s)"
-  [ "$os" = "Linux" ] || fail "this installer is for Linux (this system: $os). On Windows use: powershell -c \"irm https://noxft.it/install-server.ps1 | iex\""
+  [ "$os" = "Linux" ] || fail "this installer is for Linux (this system: $os). On Windows use: powershell -c \"irm https://gchillon.com/nox/install-server.ps1 | iex\""
   arch="$(uname -m)"
   case "$arch" in
     x86_64|amd64) ;;
